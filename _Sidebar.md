@@ -8,7 +8,7 @@
 <br/>
 [Software installation](https://github.com/matt-desmarais/PiGlassv2/wiki/Software-installation)
 <br/>
-[Advanced Software installation](https://github.com/matt-desmarais/PiGlassv2/wiki/Advanced-software-installation) (kodi addons, etc)
+[Advanced Software installation](https://github.com/matt-desmarais/PiGlassv2/wiki/Advanced-software-installation)
 <br/>
 [Usage](https://github.com/matt-desmarais/PiGlassv2/wiki/Usage)
 <br/>
